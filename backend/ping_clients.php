@@ -3,9 +3,8 @@ header("Content-Type: application/json");
 
 // --- Clients list (name + ip) ---
 $clients = [
-  [ "name" => "SIFY CDN", "ip" => "192.168.24.5" ],
-  [ "name" => "SHARPLINK INDORE CDN", "ip" => "192.168.25.5" ],
-  [ "name" => "SPIDERLINK_NOIDA", "ip" => "192.168.5.101" ],
+  [ "name" => "Kolkata Hathway Cdn", "ip" => "192.169.12.78" ],
+  [ "name" => "Suchatta Datta Malda Cdn", "ip" => "192.168.12.85" ],
 ];
 
 $results = [];
